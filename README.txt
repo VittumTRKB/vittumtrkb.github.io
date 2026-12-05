@@ -58,5 +58,5 @@ Versión 0.15 — preparación editorial y utilidades
 - Los servicios externos (GitHub Pages, follow.it, giscus, Supabase, OAuth y API de Releases) necesitan configuración y pruebas públicas. No hay cuentas ni claves conectadas en esta entrega.
 
 Versión 1.0 — paquete de publicación
-- Nueva ficha de Valkyrie Profile: Covenant of the Plume, NDS. El ZIP incluido en downloads contiene exclusivamente el parche BPS y sus instrucciones. No se incluye la ROM. RC2 es una publicación de prueba, no una certificación de estabilidad. El botón enlaza directamente al ZIP.
-- Para activar la web, sube el contenido extraído (incluida la carpeta .github) al repositorio público y configura Settings > Pages > GitHub Actions. La fecha de publicación se genera durante el despliegue. Los servicios externos siguen sin configurar.
+- Nueva ficha de Valkyrie Profile: Covenant of the Plume, NDS. El ZIP incluido en downloads contiene exclusivamente el parche BPS y sus instrucciones. No se incluye la ROM. La traducción 1.0 RC2 fue probada en DraStic y melonDS. El botón enlaza directamente al ZIP.
+- Con GitHub Actions como fuente en Settings > Pages, el flujo «Publish Vittum and release feed» publica los cambios de main. También genera el RSS y las fechas de publicación durante el despliegue. Los servicios externos siguen sin configurar.
