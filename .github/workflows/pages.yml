@@ -30,7 +30,7 @@ jobs:
           PAGES_URL: ${{ steps.pages.outputs.base_url }}
         run: |
           mkdir _site
-          cp -R index.html mascota.webp downloads README.txt setup scripts _site/
+          cp -R index.html mascota.webp downloads portadas README.txt setup scripts _site/
           python3 scripts/feed.py "$PAGES_URL" _site/feed.xml
           python3 scripts/request_catalog.py _site/request-catalog.json
       - uses: actions/upload-pages-artifact@v4
