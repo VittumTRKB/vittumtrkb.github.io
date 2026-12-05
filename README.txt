@@ -60,3 +60,9 @@ Versión 0.15 — preparación editorial y utilidades
 Versión 1.0 — paquete de publicación
 - Nueva ficha de Valkyrie Profile: Covenant of the Plume, NDS. El ZIP incluido en downloads contiene exclusivamente el parche BPS y sus instrucciones. No se incluye la ROM. La traducción 1.0 RC2 fue probada en DraStic y melonDS. El botón enlaza directamente al ZIP.
 - Con GitHub Actions como fuente en Settings > Pages, el flujo «Publish Vittum and release feed» publica los cambios de main. También genera el RSS y las fechas de publicación durante el despliegue. Los servicios externos siguen sin configurar.
+
+Valoraciones de traducciones
+1. En el SQL Editor de Supabase, ejecuta setup/valoraciones.sql. La migración habilita Valkyrie Profile y guarda un voto editable de 1 a 5 por cuenta. La ficha muestra el promedio y el total de votos sin revelar quién votó.
+2. En Supabase Authentication, habilita GitHub como proveedor. Configura en GitHub la URL de callback que indica Supabase y añade https://vittumtrkb.github.io/?ratings=1 a Redirect URLs en Supabase. La guía está en https://supabase.com/docs/guides/auth/social-login/auth-github.
+3. En el Editor local de Vittum, completa Configuración de valoraciones con la URL del proyecto y una clave pública sb_publishable_. Exporta index.html y publícalo. Guarda el secreto OAuth en Supabase.
+4. Para habilitar otro juego publicado, inserta su ID de ficha en public.vittum_rating_projects. Puedes usar el mismo proyecto de Supabase para valoraciones y peticiones.
