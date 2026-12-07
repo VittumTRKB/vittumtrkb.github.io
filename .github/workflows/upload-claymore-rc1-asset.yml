@@ -1,0 +1,25 @@
+name: Upload Claymore RC1 asset
+
+on:
+  push:
+    branches: [publicar-claymore-rc1]
+    paths:
+      - .github/workflows/upload-claymore-rc1-asset.yml
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Upload the unchanged patch ZIP to the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          asset="$RUNNER_TEMP/claymore-gingan-no-majo-e.zip"
+          cp 'downloads/Claymore - Gingan no Majo (E).zip' "$asset"
+          gh release upload claymore-1.0-rc1 "$asset#Claymore - Gingan no Majo (E).zip" --repo "$GITHUB_REPOSITORY"
